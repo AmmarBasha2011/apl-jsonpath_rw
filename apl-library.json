@@ -1,20 +1,20 @@
 {
-  "name": "jsonpath_rw",
-  "package": "jsonpath-rw",
-  "version": "1.0.0",
-  "title": "مكتبة jsonpath_rw — مكتبة jsonpath_rw للغة APL للغة APL",
-  "description": "مكتبة jsonpath_rw للغة APL. كلمات عربية للغة APL تلف حزمة jsonpath_rw.",
-  "entry": "jsonpath_rw_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "jsonpath-rw"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "jsonpath_rw"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-jsonpath_rw"
+ "name": "jsonpath_rw",
+ "package": "jsonpath-rw",
+ "version": "1.0.0",
+ "title": "مكتبة jsonpath_rw للغة APL",
+ "description": "مكتبة jsonpath_rw للغة APL. كلمات عربية للغة APL تلف حزمة jsonpath_rw.",
+ "entry": "jsonpath_rw_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "jsonpath-rw"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "jsonpath_rw"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-jsonpath_rw"
 }
