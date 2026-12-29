@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة jsonpath_rw للغة APL
 
 مكتبة jsonpath_rw للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `jsonpath_rw`.
